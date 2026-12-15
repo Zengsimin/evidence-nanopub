@@ -1,0 +1,542 @@
+{
+  "case_id": "synthetic-example",
+  "sources": [
+    {
+      "id": "demo",
+      "file": "material.txt",
+      "title": "Synthetic measurement and methods excerpts",
+      "version": "Example v1",
+      "authors": [],
+      "year": null,
+      "identifiers": {}
+    }
+  ],
+  "claims": [
+    {
+      "subject": "Sampler Q",
+      "predicate": "uses",
+      "object": "uniform grid sampling",
+      "polarity": "positive",
+      "statement": "Sampler Q uses uniform grid sampling for calibration.",
+      "scope": {
+        "phase": "calibration"
+      },
+      "assessment": {
+        "status": "supported",
+        "reason": "The single supplied example line states this relation and scope directly."
+      },
+      "evidence": [
+        {
+          "source": "demo",
+          "kind": "text",
+          "basis": "direct",
+          "locator": "Example material, line 1",
+          "page": 1,
+          "start": 1,
+          "end": 1,
+          "quote": "Sampler Q uses uniform grid sampling for calibration."
+        }
+      ]
+    },
+    {
+      "subject": "Sampler Q",
+      "predicate": "reports_value",
+      "object": "0.14",
+      "polarity": "positive",
+      "statement": "On Grid-Test, Sampler Q recorded a mean error of 0.14.",
+      "scope": {
+        "dataset": "Grid-Test",
+        "metric": "mean error"
+      },
+      "assessment": {
+        "status": "supported",
+        "reason": "The single supplied example line states this relation and scope directly."
+      },
+      "evidence": [
+        {
+          "source": "demo",
+          "kind": "text",
+          "basis": "direct",
+          "locator": "Example material, line 2",
+          "page": 1,
+          "start": 2,
+          "end": 2,
+          "quote": "On Grid-Test, Sampler Q recorded a mean error of 0.14."
+        }
+      ]
+    },
+    {
+      "subject": "Sampler Q",
+      "predicate": "higher_than",
+      "object": "Sampler R",
+      "polarity": "positive",
+      "statement": "On Grid-Test, Sampler Q achieved higher recall than Sampler R.",
+      "scope": {
+        "dataset": "Grid-Test",
+        "metric": "recall"
+      },
+      "assessment": {
+        "status": "supported",
+        "reason": "The single supplied example line states this relation and scope directly."
+      },
+      "evidence": [
+        {
+          "source": "demo",
+          "kind": "text",
+          "basis": "direct",
+          "locator": "Example material, line 3",
+          "page": 1,
+          "start": 3,
+          "end": 3,
+          "quote": "On Grid-Test, Sampler Q achieved higher recall than Sampler R."
+        }
+      ]
+    },
+    {
+      "subject": "Sampler Q",
+      "predicate": "lower_than",
+      "object": "Sampler R",
+      "polarity": "positive",
+      "statement": "On Grid-Test, Sampler Q had lower median runtime than Sampler R.",
+      "scope": {
+        "dataset": "Grid-Test",
+        "metric": "median runtime"
+      },
+      "assessment": {
+        "status": "supported",
+        "reason": "The single supplied example line states this relation and scope directly."
+      },
+      "evidence": [
+        {
+          "source": "demo",
+          "kind": "text",
+          "basis": "direct",
+          "locator": "Example material, line 4",
+          "page": 1,
+          "start": 4,
+          "end": 4,
+          "quote": "On Grid-Test, Sampler Q had lower median runtime than Sampler R."
+        }
+      ]
+    },
+    {
+      "subject": "Sampler Q",
+      "predicate": "evaluated_on",
+      "object": "Noise-Set",
+      "polarity": "positive",
+      "statement": "The Sampler Q comparison used the Noise-Set benchmark.",
+      "scope": {
+        "phase": "comparison"
+      },
+      "assessment": {
+        "status": "supported",
+        "reason": "The single supplied example line states this relation and scope directly."
+      },
+      "evidence": [
+        {
+          "source": "demo",
+          "kind": "text",
+          "basis": "direct",
+          "locator": "Example material, line 5",
+          "page": 1,
+          "start": 5,
+          "end": 5,
+          "quote": "The Sampler Q comparison used the Noise-Set benchmark."
+        }
+      ]
+    },
+    {
+      "subject": "Noise-Set",
+      "predicate": "derived_from",
+      "object": "simulated kernel traces",
+      "polarity": "positive",
+      "statement": "Noise-Set was derived from simulated kernel traces.",
+      "scope": {
+        "phase": "benchmark construction"
+      },
+      "assessment": {
+        "status": "supported",
+        "reason": "The single supplied example line states this relation and scope directly."
+      },
+      "evidence": [
+        {
+          "source": "demo",
+          "kind": "text",
+          "basis": "direct",
+          "locator": "Example material, line 6",
+          "page": 1,
+          "start": 6,
+          "end": 6,
+          "quote": "Noise-Set was derived from simulated kernel traces."
+        }
+      ]
+    },
+    {
+      "subject": "Filter L",
+      "predicate": "compares_with",
+      "object": "Filter S",
+      "polarity": "positive",
+      "statement": "The study compared Filter L with Filter S under equal input resolution.",
+      "scope": {
+        "control": "equal input resolution"
+      },
+      "assessment": {
+        "status": "supported",
+        "reason": "The single supplied example line states this relation and scope directly."
+      },
+      "evidence": [
+        {
+          "source": "demo",
+          "kind": "text",
+          "basis": "direct",
+          "locator": "Example material, line 7",
+          "page": 1,
+          "start": 7,
+          "end": 7,
+          "quote": "The study compared Filter L with Filter S under equal input resolution."
+        }
+      ]
+    },
+    {
+      "subject": "ambient temperature",
+      "predicate": "associated_with",
+      "object": "sensor drift",
+      "polarity": "positive",
+      "statement": "In the observation log, ambient temperature was associated with sensor drift.",
+      "scope": {
+        "dataset": "observation log"
+      },
+      "assessment": {
+        "status": "supported",
+        "reason": "The single supplied example line states this relation and scope directly."
+      },
+      "evidence": [
+        {
+          "source": "demo",
+          "kind": "text",
+          "basis": "direct",
+          "locator": "Example material, line 8",
+          "page": 1,
+          "start": 8,
+          "end": 8,
+          "quote": "In the observation log, ambient temperature was associated with sensor drift."
+        }
+      ]
+    },
+    {
+      "subject": "feature Z",
+      "predicate": "predicts",
+      "object": "peak oscillator amplitude",
+      "polarity": "positive",
+      "statement": "In the held-out split, feature Z predicted peak oscillator amplitude.",
+      "scope": {
+        "dataset": "held-out split"
+      },
+      "assessment": {
+        "status": "supported",
+        "reason": "The single supplied example line states this relation and scope directly."
+      },
+      "evidence": [
+        {
+          "source": "demo",
+          "kind": "text",
+          "basis": "direct",
+          "locator": "Example material, line 9",
+          "page": 1,
+          "start": 9,
+          "end": 9,
+          "quote": "In the held-out split, feature Z predicted peak oscillator amplitude."
+        }
+      ]
+    },
+    {
+      "subject": "oscillation",
+      "predicate": "observed_in",
+      "object": "buffer zone",
+      "polarity": "positive",
+      "statement": "An oscillation was observed in the buffer zone during the settling phase.",
+      "scope": {
+        "phase": "settling"
+      },
+      "assessment": {
+        "status": "supported",
+        "reason": "The single supplied example line states this relation and scope directly."
+      },
+      "evidence": [
+        {
+          "source": "demo",
+          "kind": "text",
+          "basis": "direct",
+          "locator": "Example material, line 10",
+          "page": 1,
+          "start": 10,
+          "end": 10,
+          "quote": "An oscillation was observed in the buffer zone during the settling phase."
+        }
+      ]
+    },
+    {
+      "subject": "drift",
+      "predicate": "defines",
+      "object": "change in the zero-input reading",
+      "polarity": "positive",
+      "statement": "The protocol defines drift as the change in the zero-input reading.",
+      "scope": {
+        "context": "protocol"
+      },
+      "assessment": {
+        "status": "supported",
+        "reason": "The single supplied example line states this relation and scope directly."
+      },
+      "evidence": [
+        {
+          "source": "demo",
+          "kind": "text",
+          "basis": "direct",
+          "locator": "Example material, line 11",
+          "page": 1,
+          "start": 11,
+          "end": 11,
+          "quote": "The protocol defines drift as the change in the zero-input reading."
+        }
+      ]
+    },
+    {
+      "subject": "constant signal",
+      "predicate": "implies",
+      "object": "zero range",
+      "polarity": "positive",
+      "statement": "For a closed interval, a constant signal implies zero range.",
+      "scope": {
+        "domain": "closed interval"
+      },
+      "assessment": {
+        "status": "supported",
+        "reason": "The single supplied example line states this relation and scope directly."
+      },
+      "evidence": [
+        {
+          "source": "demo",
+          "kind": "text",
+          "basis": "direct",
+          "locator": "Example material, line 12",
+          "page": 1,
+          "start": 12,
+          "end": 12,
+          "quote": "For a closed interval, a constant signal implies zero range."
+        }
+      ]
+    },
+    {
+      "subject": "Filter L",
+      "predicate": "describes",
+      "object": "two-pass filter",
+      "polarity": "positive",
+      "statement": "The analysis describes Filter L as a two-pass filter.",
+      "scope": {
+        "source_section": "analysis"
+      },
+      "assessment": {
+        "status": "supported",
+        "reason": "The single supplied example line states this relation and scope directly."
+      },
+      "evidence": [
+        {
+          "source": "demo",
+          "kind": "text",
+          "basis": "direct",
+          "locator": "Example material, line 13",
+          "page": 1,
+          "start": 13,
+          "end": 13,
+          "quote": "The analysis describes Filter L as a two-pass filter."
+        }
+      ]
+    },
+    {
+      "subject": "short observation windows",
+      "predicate": "limits",
+      "object": "seasonal variability estimates",
+      "polarity": "positive",
+      "statement": "Short observation windows limit estimates of seasonal variability.",
+      "scope": {
+        "method": "windowed observations"
+      },
+      "assessment": {
+        "status": "supported",
+        "reason": "The single supplied example line states this relation and scope directly."
+      },
+      "evidence": [
+        {
+          "source": "demo",
+          "kind": "text",
+          "basis": "direct",
+          "locator": "Example material, line 14",
+          "page": 1,
+          "start": 14,
+          "end": 14,
+          "quote": "Short observation windows limit estimates of seasonal variability."
+        }
+      ]
+    },
+    {
+      "subject": "adding a damping pad",
+      "predicate": "decreases",
+      "object": "peak oscillation amplitude",
+      "polarity": "positive",
+      "statement": "In the randomized bench test, adding a damping pad decreases peak oscillation amplitude.",
+      "scope": {
+        "design": "randomized bench test"
+      },
+      "assessment": {
+        "status": "supported",
+        "reason": "The single supplied example line states this relation and scope directly."
+      },
+      "evidence": [
+        {
+          "source": "demo",
+          "kind": "text",
+          "basis": "direct",
+          "locator": "Example material, line 15",
+          "page": 1,
+          "start": 15,
+          "end": 15,
+          "quote": "In the randomized bench test, adding a damping pad decreases peak oscillation amplitude."
+        }
+      ]
+    },
+    {
+      "subject": "raising the gain",
+      "predicate": "increases",
+      "object": "sensor output amplitude",
+      "polarity": "positive",
+      "statement": "In the controlled calibration sweep, raising the gain increases sensor output amplitude.",
+      "scope": {
+        "design": "controlled calibration sweep"
+      },
+      "assessment": {
+        "status": "supported",
+        "reason": "The single supplied example line states this relation and scope directly."
+      },
+      "evidence": [
+        {
+          "source": "demo",
+          "kind": "text",
+          "basis": "direct",
+          "locator": "Example material, line 16",
+          "page": 1,
+          "start": 16,
+          "end": 16,
+          "quote": "In the controlled calibration sweep, raising the gain increases sensor output amplitude."
+        }
+      ]
+    },
+    {
+      "subject": "panel A",
+      "predicate": "no_detected_difference",
+      "object": "panel B",
+      "polarity": "positive",
+      "statement": "The bench comparison detected no difference in tolerance between panel A and panel B.",
+      "scope": {
+        "metric": "tolerance",
+        "design": "bench comparison"
+      },
+      "assessment": {
+        "status": "supported",
+        "reason": "The single supplied example line states this relation and scope directly."
+      },
+      "evidence": [
+        {
+          "source": "demo",
+          "kind": "text",
+          "basis": "direct",
+          "locator": "Example material, line 17",
+          "page": 1,
+          "start": 17,
+          "end": 17,
+          "quote": "The bench comparison detected no difference in tolerance between panel A and panel B."
+        }
+      ]
+    },
+    {
+      "subject": "Model K",
+      "predicate": "reports_value",
+      "object": "89%",
+      "polarity": "positive",
+      "statement": "On the held-out split, Model K recorded 89% accuracy.",
+      "scope": {
+        "metric": "accuracy",
+        "dataset": "held-out split"
+      },
+      "assessment": {
+        "status": "supported",
+        "reason": "The single supplied example line states this relation and scope directly."
+      },
+      "evidence": [
+        {
+          "source": "demo",
+          "kind": "text",
+          "basis": "direct",
+          "locator": "Example material, line 18",
+          "page": 1,
+          "start": 18,
+          "end": 18,
+          "quote": "On the held-out split, Model K recorded 89% accuracy."
+        }
+      ]
+    },
+    {
+      "subject": "protocol",
+      "predicate": "uses",
+      "object": "adaptive thresholds",
+      "polarity": "negative",
+      "statement": "The protocol does not use adaptive thresholds during calibration.",
+      "scope": {
+        "phase": "calibration"
+      },
+      "assessment": {
+        "status": "supported",
+        "reason": "The single supplied example line states this relation and scope directly."
+      },
+      "evidence": [
+        {
+          "source": "demo",
+          "kind": "text",
+          "basis": "direct",
+          "locator": "Example material, line 19",
+          "page": 1,
+          "start": 19,
+          "end": 19,
+          "quote": "The protocol does not use adaptive thresholds during calibration."
+        }
+      ]
+    },
+    {
+      "subject": "Lot C",
+      "predicate": "reports_value",
+      "object": "2.5 mm",
+      "polarity": "positive",
+      "statement": "Lot C had a median thickness of 2.5 mm at baseline.",
+      "scope": {
+        "metric": "median thickness",
+        "time": "baseline"
+      },
+      "assessment": {
+        "status": "supported",
+        "reason": "The single supplied example line states this relation and scope directly."
+      },
+      "evidence": [
+        {
+          "source": "demo",
+          "kind": "text",
+          "basis": "direct",
+          "locator": "Example material, line 20",
+          "page": 1,
+          "start": 20,
+          "end": 20,
+          "quote": "Lot C had a median thickness of 2.5 mm at baseline."
+        }
+      ]
+    }
+  ]
+}

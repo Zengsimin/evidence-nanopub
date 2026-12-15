@@ -1,0 +1,20 @@
+Sampler Q uses uniform grid sampling for calibration.
+On Grid-Test, Sampler Q recorded a mean error of 0.14.
+On Grid-Test, Sampler Q achieved higher recall than Sampler R.
+On Grid-Test, Sampler Q had lower median runtime than Sampler R.
+The Sampler Q comparison used the Noise-Set benchmark.
+Noise-Set was derived from simulated kernel traces.
+The study compared Filter L with Filter S under equal input resolution.
+In the observation log, ambient temperature was associated with sensor drift.
+In the held-out split, feature Z predicted peak oscillator amplitude.
+An oscillation was observed in the buffer zone during the settling phase.
+The protocol defines drift as the change in the zero-input reading.
+For a closed interval, a constant signal implies zero range.
+The analysis describes Filter L as a two-pass filter.
+Short observation windows limit estimates of seasonal variability.
+In the randomized bench test, adding a damping pad decreases peak oscillation amplitude.
+In the controlled calibration sweep, raising the gain increases sensor output amplitude.
+The bench comparison detected no difference in tolerance between panel A and panel B.
+On the held-out split, Model K recorded 89% accuracy.
+The protocol does not use adaptive thresholds during calibration.
+Lot C had a median thickness of 2.5 mm at baseline.
